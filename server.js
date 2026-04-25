@@ -12,7 +12,7 @@ app.use(express.json());
 /* =========================
    🔥 MONGODB CONNECTION
 ========================= */
-const MONGODB_URI = process.env.MONGODB_URI || 'mongodb+srv://harshaffiliate16_db_user:5xJ3LN2LqA6qF6nt@cluster0.szkskqk.mongodb.net/?appName=Cluster0';
+const MONGODB_URI = process.env.MONGODB_URI || 'mongodb+srv://jameswilliamsafm_db_user:n91a56EOL12yGewn@batman-hush.u4kvp7n.mongodb.net/?appName=batman-hush';
 
 /* =========================
    🔥 MONGODB SCHEMAS
@@ -1195,7 +1195,7 @@ app.get('/api/health', (req, res) => {
 ========================= */
 setInterval(async () => {
   try {
-    await axios.get("https://iamsuperman-backend.onrender.com/api/health");
+    await axios.get("https://batman-hush-backend.onrender.com/api/health");
     console.log("[PING] Keeping server alive");
   } catch (e) {}
 }, 5 * 60 * 1000);
